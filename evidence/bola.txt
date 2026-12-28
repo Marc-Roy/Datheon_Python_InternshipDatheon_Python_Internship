@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.10
+Date: Sun, 22 Nov 2026 05:57:59 GMT
+Content-Type: application/json
+Content-Length: 145
+Connection: close
+
+{"department":"Information Technology","email":"brian@example.test","id":105,"name":"Brian Smith","notes":"Interested in software engineering."}

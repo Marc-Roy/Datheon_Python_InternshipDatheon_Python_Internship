@@ -1,0 +1,8 @@
+HTTP/1.1 403 FORBIDDEN
+Server: Werkzeug/3.1.9 Python/3.14.10
+Date: Sun, 22 Nov 2026 05:58:34 GMT
+Content-Type: application/json
+Content-Length: 80
+Connection: close
+
+{"error":"Forbidden","message":"You are not authorized to access this record."}

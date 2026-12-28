@@ -1,0 +1,8 @@
+HTTP/1.1 401 UNAUTHORIZED
+Server: Werkzeug/3.1.9 Python/3.14.10
+Date: Sun, 22 Nov 2026 05:58:10 GMT
+Content-Type: application/json
+Content-Length: 36
+Connection: close
+
+{"error":"Authentication required"}
